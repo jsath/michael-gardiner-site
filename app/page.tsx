@@ -1,3 +1,5 @@
+import CopyrightYear from "./copyright-year";
+
 export default function Home() {
   return (
     <main className="min-h-screen">
@@ -188,7 +190,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="py-8 px-6 border-t border-[#2a2a2a] text-center text-sm text-[#a0a0a0]">
-        © {new Date().getFullYear()} Michael Gardiner. All rights reserved.
+        © <CopyrightYear /> Michael Gardiner. All rights reserved.
       </footer>
     </main>
   );
